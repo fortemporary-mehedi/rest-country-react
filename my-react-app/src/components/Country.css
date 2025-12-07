@@ -1,0 +1,7 @@
+.disabled{
+    pointer-events: none;
+    background-color: #c0a4a4;
+}
+.visible{
+    visibility: visible;
+}
